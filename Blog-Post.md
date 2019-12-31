@@ -2,6 +2,8 @@
 
 As we see, the global economy is moving towards a digitalized approach with a digital eco-system, hence transactions concerning money transfer and investments have long since become cashless. The cryptocurrency is another phenomenon in the world of global currency that is emerging as a capable addition to the digital payment domain. Today we see the cryptocurrency exchange development company is more popular than any other development centre. After all, it offers several benefits concerning financial transactions, which make it a significant element in the digital market. The cryptocurrency is primarily an exchange medium including the usual currencies such as the US Dollar. 
 
+![Cryptocurrency exchange](https://www.cryptextechnologies.com/assets/vertical/cryptocurrency-exchange1.jpg)
+
 However, it is primarily meant for exchanging any kind of digital information. It has become an inexpensive, secure and faster option when compared to the regular currencies. Thus it has become a highly-favoured choice as opposed to the conventional currency. 
 
 ## Why Cryptocurrency is a reliable option as a Medium of Financial Transaction?
@@ -25,3 +27,4 @@ For any transaction, you would incur some transaction fees when you are dealing 
 ### Final Thoughts 
 Cryptocurrencies are now being accepted globally. This has made transactions hassle-free. Due to the various benefits of digital coins, they have become significant as a medium for financial transactions. 
 Cryptex Technologies is one of the premier cryptocurrency exchange development company in India. We have been trusted by several clients when it comes to cryptocurrency exchange development. If you want to know more about cryptocurrency or it exchange development, please feel free to talk to our experts by getting in touch with us. To know more, have a peek at this [Website](https://www.cryptextechnologies.com/portfolio/cryptocurrency-exchange-development) of cryptocurrency exchange development company.
+
